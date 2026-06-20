@@ -14,7 +14,7 @@
     "@amcharts/amcharts4": "^4.9.9",
     "@amcharts/amcharts4-geodata": "^4.1.12",
     "@angular/animations": "~9.0.7",
-    "@angular/common": "^9.0.7",
+    "@angular/common": "^20.3.25",
     "@angular/compiler": "~9.0.7",
     "@angular/core": "~9.0.7",
     "@angular/forms": "~9.0.7",
